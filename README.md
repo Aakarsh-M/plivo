@@ -26,19 +26,6 @@ A Node.js and Express application demonstrating an automated outbound call syste
 
 ---
 
-## Configuration & Credentials
-
-The application uses the following pre-configured credentials provided for the technical assignment[cite: 1]:
-
-| Parameter | Value |
-| :--- | :--- |
-| **Auth ID** | `MAMTAWMGI0MZCTNTYZZS` |
-| **Auth Token** | `M2Y2MzllMWEtOGU5Ny00YzYxLWFkNzItZmE5ZmNl` |
-| **Plivo Source Number** | `+918035454161` |
-| **Live Associate Number** | `02264236412` |
-
----
-
 ## Setup & Installation Instructions
 
 ### 1. Clone & Install Dependencies
